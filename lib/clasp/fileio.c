@@ -74,7 +74,8 @@ basename (const char *name)
 }
 
 char* readfile(void* space, char* filename, unsigned long long* strlen) {
-  char ch, *buffer;
+  int ch;
+  char *buffer;
   FILE *fp;
   unsigned long long buffersize = MAXBUFFERSIZE;
   unsigned long long len=0;
@@ -103,7 +104,8 @@ char* readfile(void* space, char* filename, unsigned long long* strlen) {
 }
 
 char** readlines(char *filename, Uint *linecount){
-  char ch, *buffer, **lines = NULL;
+  int ch;
+  char *buffer, **lines = NULL;
   FILE *fp;
   unsigned long long buffersize;
   unsigned long long len;
